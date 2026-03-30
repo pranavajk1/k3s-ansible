@@ -3,3 +3,4 @@
 ansible.cfg
 kubeconfig
 venv
+authentik-values.yaml
